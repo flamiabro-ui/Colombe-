@@ -4,7 +4,7 @@ const images = ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg', '6.jpg', '7.jpg', '
 const captions = [
   'Ce sourire, tout simplement.😉',
   'Un instant à garder précieusement',
-  'Front sur nous 😂😍'
+  'Front sur nous 😂😍',
   'Une allure qui ne passe pas inaperçue',
   'Encore un souvenir à chérir',
   'Toujours une bonne raison de rire',
